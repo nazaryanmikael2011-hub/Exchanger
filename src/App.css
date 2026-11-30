@@ -1,0 +1,41 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 4px;
+    width: 360px;
+    height: 100%;
+    padding: 20px;
+    border: 4px double palegreen;
+    border-radius: 14px;
+    background-color: lightgreen;
+    color: #555;
+    text-shadow: 1px 1px 1px black;
+}
+
+label {
+    font-weight: 800;
+}
+
+input{
+    font-size: 16px;
+}
+
+.selectors {
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+}
+
+select {
+    text-align: center;
+    background-color: #cfffff;
+    padding-bottom: 10px;
+    transition: 0.4s;
+}
+
+select:hover {
+    background-color: aqua;
+    border-color: #ffffff;
+}
